@@ -1,6 +1,10 @@
 {
   "desktop": {
     "title": "define:TOOLKIT — 송창기 AI 툴킷·MCP 쇼케이스",
+    "canonical": "https://oy-toolkit.archives.ai.kr/",
+    "ogUrl": "https://oy-toolkit.archives.ai.kr/",
+    "ogImage": "https://oy-toolkit.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-toolkit.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 1440,
@@ -30,10 +34,14 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/ai-toolkit-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-toolkit.archives.ai.kr/"
   },
   "mobile": {
     "title": "define:TOOLKIT — 송창기 AI 툴킷·MCP 쇼케이스",
+    "canonical": "https://oy-toolkit.archives.ai.kr/",
+    "ogUrl": "https://oy-toolkit.archives.ai.kr/",
+    "ogImage": "https://oy-toolkit.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-toolkit.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 390,
@@ -63,6 +71,6 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/ai-toolkit-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-toolkit.archives.ai.kr/"
   }
 }
